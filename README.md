@@ -6,6 +6,15 @@
 
 ```
 lib/
+├── main.dart                          # Entry point
+├── apps/
+│   └── app.dart                       # MainApp 
+├── models/
+│   ├── dashboard_item.dart            # DashboardItem model
+│   ├── category.dart                  # Category model
+│   └── product.dart                   # Product model
+├── widget/
+│   └── dashboard_card.dart            # DashboardCard reusable widget
 └── view/
     └── screens/
         ├── 1/

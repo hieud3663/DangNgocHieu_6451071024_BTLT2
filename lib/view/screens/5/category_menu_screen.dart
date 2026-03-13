@@ -1,11 +1,5 @@
 import 'package:flutter/material.dart';
-
-class _Category {
-  _Category({required this.name, required this.items, this.isExpanded = false});
-  final String name;
-  final List<String> items;
-  bool isExpanded;
-}
+import '../../../models/category.dart';
 
 class CategoryMenuScreen extends StatefulWidget {
   const CategoryMenuScreen({super.key});
@@ -15,10 +9,10 @@ class CategoryMenuScreen extends StatefulWidget {
 }
 
 class _CategoryMenuScreenState extends State<CategoryMenuScreen> {
-  final List<_Category> _categories = [
-    _Category(name: 'Fruits', items: ['Apple 🍎', 'Banana 🍌', 'Orange 🍊'], isExpanded: true),
-    _Category(name: 'Vegetables', items: ['Carrot 🥕', 'Broccoli 🥦', 'Tomato 🍅']),
-    _Category(name: 'Drinks', items: ['Water 💧', 'Coffee ☕', 'Juice 🧃']),
+  final List<Category> _categories = [
+    Category(name: 'Fruits', items: ['Apple 🍎', 'Banana 🍌', 'Orange 🍊'], isExpanded: true),
+    Category(name: 'Vegetables', items: ['Carrot 🥕', 'Broccoli 🥦', 'Tomato 🍅']),
+    Category(name: 'Drinks', items: ['Water 💧', 'Coffee ☕', 'Juice 🧃']),
   ];
 
   @override
